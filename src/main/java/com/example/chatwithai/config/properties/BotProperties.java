@@ -1,4 +1,7 @@
 package com.example.chatwithai.config.properties;
 
-public record BotProperties() {
+import org.springframework.boot.context.properties.ConfigurationProperties;
+
+@ConfigurationProperties(prefix = "bot")
+public record BotProperties(String name, String token) {
 }
